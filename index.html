@@ -1,0 +1,506 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Birthday Surprise for Payal 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <audio id="birthday-music" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" onclick="toggleMusic()">
+    🎵 Play Music
+</button>
+
+
+<button id="music-toggle" onclick="toggleMusic()">
+    🎵 Play Music
+</button>
+<!-- WELCOME PAGE -->
+
+<section id="welcome-screen" class="screen active">
+
+    <div class="welcome-content">
+
+        <div class="welcome-decoration">🎀</div>
+
+        <p class="subtitle">A LITTLE SURPRISE AWAITS</p>
+
+        <h1>Someone has<br>something for you!</h1>
+
+        <p class="welcome-description">
+            But first, you have to answer a few questions...
+        </p>
+
+        <button id="open-gift-btn" onclick="startQuestions()">
+            Open Your Gift 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- QUESTION PAGE -->
+
+<section id="question-screen" class="screen">
+
+    <div class="question-container">
+
+        <div class="question-header">
+
+            <p class="subtitle">A LITTLE GAME BEFORE THE SURPRISE</p>
+
+            <div class="progress-info">
+                <span id="question-number">Question 1 of 5</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+        </div>
+
+        <div class="question-card" id="question-card">
+
+            <div class="question-emoji" id="question-emoji">🌸</div>
+
+            <h2 id="question-text">You know what is today?</h2>
+
+            <div class="answer-buttons" id="answer-buttons">
+
+                <button onclick="answerQuestion('yes')">YES</button>
+
+                <button onclick="answerQuestion('no')">NO</button>
+
+            </div>
+
+            <div id="reaction-message"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL QUESTION -->
+
+<section id="final-question-screen" class="screen">
+
+    <div class="final-question-content">
+
+        <div class="gift-animation">🎁</div>
+
+        <p class="subtitle">ONE LAST QUESTION</p>
+
+        <h1>Do you want your gift?</h1>
+
+        <p>I've been waiting to show you something special!</p>
+
+        <div class="final-buttons">
+
+            <button onclick="startCountdown()">YESSS!! 💗</button>
+
+            <button onclick="startCountdown()">OF COURSE!! 🎀</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COUNTDOWN -->
+
+<section id="countdown-screen" class="screen">
+
+    <div class="countdown-content">
+
+        <p class="subtitle">YOUR SURPRISE IS ALMOST HERE</p>
+
+        <h1>Get Ready...</h1>
+
+        <div id="countdown-number">3</div>
+
+        <p class="countdown-message">
+            Something magical is coming! ✨
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BIRTHDAY PHOTO REVEAL -->
+
+<section id="birthday-reveal" class="screen">
+
+    <div class="birthday-background">
+
+        <img
+            src="images/image1.jpg"
+            alt="Birthday girl"
+            id="birthday-photo"
+        >
+
+        <div class="photo-overlay"></div>
+
+        <div class="photo-effects">
+
+            <span>✨</span>
+            <span>🌸</span>
+            <span>✨</span>
+            <span>🦋</span>
+            <span>🌷</span>
+            <span>✨</span>
+
+        </div>
+
+    </div>
+
+    <div class="birthday-reveal-content">
+
+        <p class="subtitle">TODAY IS YOUR DAY</p>
+
+        <h1>HAPPY BIRTHDAY</h1>
+
+        <h2>payal ♡</h2>
+
+        <p class="celebration-text">
+            Get Ready for Celebration! 🎉
+        </p>
+
+        <button onclick="enterBirthdayWebsite()">
+            Enter Your Birthday Universe ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN BIRTHDAY WEBSITE -->
+
+<section id="main-website" class="screen">
+
+    <div class="birthday-entrance">
+
+        <div class="floating-heart">❤</div>
+
+        <div class="birthday-heading">
+
+            <p class="small-heading">
+                A SPECIAL DAY FOR SOMEONE SPECIAL
+            </p>
+
+            <h1>HAPPY BIRTHDAY</h1>
+
+            <h2>PAYAL ❤</h2>
+
+        </div>
+
+
+        <div class="birthday-wishes">
+
+            <p>
+                May your day be filled with endless happiness,
+                beautiful memories, sweet surprises,
+                and everything your heart wishes for.
+            </p>
+
+            <p class="wish-ending">
+                Keep shining and keep smiling! ❤
+            </p>
+
+        </div>
+
+
+        <div class="birthday-treats">
+
+            <span>🎂</span>
+            <span>🍫</span>
+            <span>🧁</span>
+            <span>🍬</span>
+            <span>🍰</span>
+            <span>🍫</span>
+
+        </div>
+
+
+        <button class="click-me-btn" onclick="showChatMemories()">
+            Click Me ❤️
+        </button>
+
+
+        <!-- CHAT MEMORIES -->
+
+        <div class="chat-memories" id="chat-memories">
+
+            <h2>Our Little Memories ❤</h2>
+
+            <div class="chat-gallery">
+
+                <div class="memory-card">
+                    <img src="images/chat1.jpg" alt="Memory 1">
+                </div>
+
+                <div class="memory-card">
+                    <img src="images/chat2.jpg" alt="Memory 2">
+                </div>
+
+                <div class="memory-card">
+                    <img src="images/chat3.jpg" alt="Memory 3">
+                </div>
+
+            </div>
+
+
+            <button class="see-photos-btn" onclick="showPayalGallery()">
+                Mujhe click kro na payal jiii❤️
+            </button>
+
+
+            <!-- PAYAL PHOTO GALLERY -->
+
+            <div class="payal-gallery" id="payal-gallery">
+
+                <h2>A Little More of You ❤</h2>
+
+                <div class="payal-photo-grid">
+
+                    <div class="payal-photo">
+                        <img src="images/payal1.jpg" alt="Payal photo 1">
+                    </div>
+
+                    <div class="payal-photo">
+                        <img src="images/payal2.jpg" alt="Payal photo 2">
+                    </div>
+
+                    <div class="payal-photo">
+                        <img src="images/payal3.jpg" alt="Payal photo 3">
+                    </div>
+
+                    <div class="payal-photo">
+                        <img src="images/payal4.jpg" alt="Payal photo 4">
+                    </div>
+
+                    <div class="payal-photo">
+                        <img src="images/payal5.jpg" alt="Payal photo 5">
+                    </div>
+
+                    <div class="payal-photo">
+                        <img src="images/payal6.jpg" alt="Payal photo 6">
+                    </div>
+
+                </div>
+
+
+                <!-- BIRTHDAY WISH -->
+
+                <div class="birthday-final-wish">
+
+                    <p>
+                        My wish is that you achieve all your goals in life.
+                    </p>
+
+                    <h2>
+                        Once Again, Happiest Birthday Cutie! 💗
+                    </h2>
+
+                    <div class="wish-decoration">
+                        ✨ 🌸 ✨
+                    </div>
+
+                </div>
+
+
+                <!-- LETTER BUTTON -->
+
+                <button
+                    type="button"
+                    class="letter-button"
+                    onclick="openLetterPage()"
+                >
+                    One Last Surprise 💌
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="floating-decorations">
+
+            <span>❤</span>
+            <span>✨</span>
+            <span>❤</span>
+            <span>🌸</span>
+            <span>✨</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LETTER PAGE -->
+
+<section id="letter-page" class="screen">
+
+    <div class="letter-container">
+
+        <div class="letter-icon">💌</div>
+
+        <p class="letter-subtitle">
+            A LITTLE SOMETHING FROM MY SIDE
+        </p>
+
+        <h1>A Letter For You</h1>
+
+
+        <div class="letter-paper">
+
+            <h2>Dear Payal,</h2>
+
+            <p>You are a GEM in my life...</p>
+
+            <p>
+                Today is your special day, and I just want
+                you to know that I genuinely wish the best
+                for you.
+            </p>
+
+            <p>
+                Never stop being the wonderful person you are.
+            </p>
+
+            <h3>Once again, Happiest Birthday! ❤️</h3>
+
+            <p class="letter-signature">
+                With Best Wishes,<br>
+                Yours Truly ✨
+            </p>
+
+        </div>
+
+
+        <!-- SHAYARI BUTTON -->
+
+        <div class="shayari-section">
+
+            <button
+                class="shayari-button"
+                onclick="openShayariPage()"
+            >
+                Click Me 🖤
+            </button>
+
+            <div id="shayari-box">
+
+                <div class="shayari-stars">✦ ✧ ✦ ✧</div>
+
+                <p class="shayari-line">
+                    Zindagi har pal khas nahi hoti 🌹
+                </p>
+
+                <p class="shayari-line">
+                    Phool ki khushboo har pal uske paas nahi hoti
+                </p>
+
+                <p class="shayari-line">
+                    Milna hamari takdeer mein tha (●'◡'●)
+                </p>
+
+                <p class="shayari-line">
+                    Varna,<br>
+                    Itni pyari dosti ittefaaq nahi hoti ❤️
+                </p>
+
+                <div class="shayari-stars">✧ ♡ ✧</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NEW SHAYARI PAGE -->
+
+<section id="shayari-page" class="screen">
+
+    <div class="shayari-page-content">
+
+        <p class="shayari-subtitle">
+            A FEW WORDS FROM MY HEART
+        </p>
+
+        <h1>For You ✨</h1>
+
+        <div class="shayari-stars">✦ ✧ ✦</div>
+
+
+        <!-- SHAYARI LINES -->
+
+        <div id="shayari-page-box">
+
+            <p class="shayari-page-line">
+                Zindagi har pal khas nahi hoti 🌹
+            </p>
+
+            <p class="shayari-page-line">
+                Phool ki khushboo har pal uske paas nahi hoti
+            </p>
+
+            <p class="shayari-page-line">
+                Milna hamari takdeer mein tha👀👀
+            </p>
+
+            <p class="shayari-page-line">
+                Vrna,<br>
+                Itni pyari dosti ittefaaq nahi hoti ❤️
+            </p>
+
+        </div>
+
+
+        <!-- FINAL BIRTHDAY MESSAGE -->
+
+        <div class="enjoy-day-message">
+
+            <p>And once again...</p>
+
+            <h2>Enjoy Your Day! 🎂✨</h2>
+
+            <span>
+                Keep smiling, keep shining, always. 💗
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+</html>
+```
